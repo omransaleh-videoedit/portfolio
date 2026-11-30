@@ -41,7 +41,7 @@ const PORTFOLIO_ITEMS = [
     client: "Business Coach"
   },
   {
-    title: "Business Coach Short",
+    title: "edits reel education",
     category: "Business coach",
     videoSrc: "https://www.youtube.com/embed/NRjhIMKGrro",
     posterSrc: "",
