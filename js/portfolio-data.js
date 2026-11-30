@@ -41,6 +41,13 @@ const PORTFOLIO_ITEMS = [
     client: "Business Coach"
   },
   {
+    title: "Business Coach Short",
+    category: "Business coach",
+    videoSrc: "https://www.youtube.com/embed/NRjhIMKGrro",
+    posterSrc: "",
+    client: "Business Coach"
+  },
+  {
     title: "AI Agent Product - Promotional Video Sample",
     category: "Business coach",
     videoSrc: "https://www.youtube.com/embed/B3PTnGbNG2Q",
