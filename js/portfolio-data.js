@@ -6,6 +6,13 @@
 
 const PORTFOLIO_ITEMS = [
   {
+    title: "edits reel education",
+    category: "Business coach",
+    videoSrc: "https://www.youtube.com/embed/NRjhIMKGrro",
+    posterSrc: "",
+    client: "Business Coach"
+  },
+  {
     title: "Dr. Andrew Huberman — Video Editing & Motion Graphics",
     category: "Business coach",
     videoSrc: "https://www.youtube.com/embed/cZ5Oi0VvI_s",
@@ -37,13 +44,6 @@ const PORTFOLIO_ITEMS = [
     title: "Business Growth Short",
     category: "Business coach",
     videoSrc: "https://www.youtube.com/embed/VgD7roq0IO0",
-    posterSrc: "",
-    client: "Business Coach"
-  },
-  {
-    title: "edits reel education",
-    category: "Business coach",
-    videoSrc: "https://www.youtube.com/embed/NRjhIMKGrro",
     posterSrc: "",
     client: "Business Coach"
   },
